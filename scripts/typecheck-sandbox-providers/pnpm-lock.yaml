@@ -137,8 +137,8 @@ importers:
   ../../packages/plugins/sandbox-providers/novita:
     dependencies:
       novita-sandbox:
-        specifier: ^2.1.5
-        version: 2.1.5
+        specifier: ^2.1.6
+        version: 2.1.6
     devDependencies:
       '@types/node':
         specifier: ^24.0.0
@@ -1417,8 +1417,8 @@ packages:
     resolution: {integrity: sha512-+P72GAjVAbTxjjwUmwjVrqrdZROD4nf8KgpBoDxqXXTiYZZt/ud60dE5yvCSr9lRO8e8yv6kgJIC0K0PfZFVQw==}
     hasBin: true
 
-  novita-sandbox@2.1.5:
-    resolution: {integrity: sha512-CMDW+NqbrjoN/db+qr4ZGQ1UlwCMTm3To9ITFTVk/j6/lmivfvm3l6RVWwP24FlDwoX5f/LEWje/v5lusII1qg==}
+  novita-sandbox@2.1.6:
+    resolution: {integrity: sha512-qQH2w7glCfUCZDNz3zccxEtgoY/tQfe7VvedBP+vimq8BwLJR8/scJZyPdZHkvhbyJSR2WgNurCRDFcQ2IHsvw==}
     engines: {node: '>=20'}
 
   oauth4webapi@3.8.8:
@@ -2790,7 +2790,7 @@ snapshots:
       detect-libc: 2.1.2
     optional: true
 
-  novita-sandbox@2.1.5:
+  novita-sandbox@2.1.6:
     dependencies:
       '@bufbuild/protobuf': 2.17.0
       '@connectrpc/connect': 2.0.0-rc.3(@bufbuild/protobuf@2.17.0)
