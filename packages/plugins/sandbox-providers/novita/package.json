@@ -51,7 +51,7 @@
     "postpack": "if [ -f package.dev.json ]; then mv package.dev.json package.json; fi"
   },
   "dependencies": {
-    "novita-sandbox": "^2.1.5"
+    "novita-sandbox": "^2.1.6"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
